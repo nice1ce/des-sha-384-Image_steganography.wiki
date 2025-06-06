@@ -1,1 +1,1 @@
-Welcome to des-sha-384-Image_steganography!
+Welcome to the des-sha-384-Image_steganography wiki!
